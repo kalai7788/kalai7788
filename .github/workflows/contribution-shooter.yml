@@ -1,0 +1,37 @@
+name: Update Contribution Arcade
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every Monday at 04:00 UTC (09:30 IST).
+    - cron: '0 4 * * 1'
+  push:
+    paths:
+      - '.github/workflows/contribution-shooter.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-arcade
+  cancel-in-progress: false
+
+jobs:
+  update-game:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 2
+
+      - name: Generate GitHub space shooter
+        uses: czl9707/gh-space-shooter@96d45ed9a790300da731b9fc49b95d697f528464 # v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: kalai7788
+          output-path: assets/contribution-shooter.gif
+          strategy: row
+          fps: 30
+          no-amend: true
+          commit-message: 'chore: refresh contribution arcade'
