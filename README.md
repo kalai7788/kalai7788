@@ -1,93 +1,42 @@
-<!-- ⚡ Futuristic GitHub Profile – Inspired Dashboard Style -->
+<p align="center">
+  <img src="./pixel-studio/room.svg" width="100%" alt="Kalaiyarasu — Frontend Engineer | React, Flutter and Dart | Pixel Studio" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://kalaiyarasu.netlify.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/kalaiyarasus/">LinkedIn</a> ·
+  <a href="mailto:skalaiyarasu0@gmail.com">Email</a>
+</p>
 
-# 🧑‍💻 **Kalaiyarasu**
-### Full-Stack Developer 
-🌍 Tamil Nadu, India | 🕒 IST (UTC +05:30)
+## About me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalaiyarasus/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://kalaiyarasu.netlify.app/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:skalaiyarasu0@gmail.com)
+I'm a **Frontend Engineer** from Theni, Tamil Nadu, India. I work at the intersection of design and engineering, building responsive web interfaces and exploring cross-platform experiences.
 
----
+- I build component-driven interfaces with React, JavaScript and Tailwind CSS.
+- I extend my frontend skills into mobile development with Flutter and Dart.
+- I connect user interfaces to real application logic using Node.js, Firebase and databases.
 
-### 🚀 *Transforming Ideas into Interactive Digital Experiences*
+## Tech stack
 
-</div>
+| Area | Technologies |
+| :--- | :--- |
+| **Web development** | <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind&theme=dark&perline=6" height="38" alt="React, JavaScript, TypeScript, HTML, CSS, Tailwind CSS" /> |
+| **Mobile development** | <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" height="38" alt="Flutter, Dart" /> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mongodb,postgres&theme=dark&perline=5" height="38" alt="Node.js, Express, Firebase, MongoDB, PostgreSQL" /> |
+| **Developer tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark&perline=4" height="38" alt="Git, GitHub, VS Code, Figma" /> |
 
----
+## Selected work
 
-## 🧠 **About Me**
+| Project | Stack |
+| :--- | :--- |
+| [Clockify Clone](https://github.com/kalai7788/clockify-clone) — Time-tracking web interface | React · Tailwind CSS · Firebase |
+| [Med Reminder](https://github.com/kalai7788/med-reminder) | TypeScript |
+| [True Jobs](https://github.com/kalai7788/true-Jobs) | JavaScript |
 
-💡 Passionate about crafting **modern web apps** and **intuitive user interfaces**  
-⚙️ Skilled in **React.js, Firebase, Node.js** 
-🎯 Currently building **real-time apps** and **automation tools**  
-🌱 Learning **Next.js** and **System Design**  
+## Contribution arcade
 
----
+<p align="center">
+  <img src="./assets/contribution-shooter.gif" width="100%" alt="Space shooter animation generated from Kalaiyarasu's GitHub contributions" />
+</p>
 
-## ⚙️ **Tech Stack Overview**
-
-| Frontend | Backend | Tools | 
-|-----------|----------|----------------|
-| React, Tailwind CSS, HTML, CSS, JavaScript | Node.js, Express, Firebase  | Git, GitHub, VS Code, Figma |
-
-<div align="center">
-
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-
-
-</div>
-
----
-
-## 📊 **GitHub Analytics Dashboard**
-
-<div align="center">
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kalai7788&theme=github_dark)
-![](https://github-readme-streak-stats.herokuapp.com?user=kalai7788&theme=github-dark-blue&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kalai7788&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
-
-## 🏆 **Achievements**
-
-<div align="center">
-
-![trophy](https://github-profile-trophy.vercel.app/?username=kalai7788&theme=darkhub&no-frame=true&row=1&column=6)
-
-</div>
-
----
-
-## 🧩 **Recent Activity**
-
-- 🔥 Working on: **Clockify Clone (React + Firebase + Tailwind)**  
-- ✨ Building: **Emotion-Based Virtual Assistant (React + face-api.js)**  
-- 🧱 Learning: **Node.js Advanced + API Automation**  
-- 🎨 Designing: **UI for MediTrack Dashboard**
-
----
-
-## 📚 **My Learning & Articles**
-
-- [System Design Basics](https://roadmap.sh/system-design)  
-- [Firebase Authentication Guide](https://firebase.google.com/docs/auth)  
-- [Modern React Patterns 2025](https://react.dev/learn)  
-
----
-
-<div align="center">
-
-### 💬 “Code is where imagination meets precision.”  
-🕶 *Crafting digital experiences with clean code and creative design.*
-
-![](https://komarev.com/ghpvc/?username=kalai7788&color=blueviolet&style=flat-square)
-
-</div>
+<sub>Artwork adapted from <a href="https://github.com/reyhanamd/GitFolio/tree/main/pixel-studio">GitFolio Pixel Studio</a> · Contribution animation by <a href="https://github.com/czl9707/gh-space-shooter">GitHub Space Shooter</a> · Icons by <a href="https://skillicons.dev/">Skill Icons</a></sub>
