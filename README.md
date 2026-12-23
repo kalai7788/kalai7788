@@ -10,11 +10,9 @@
 
 ## About me
 
-I'm a **Frontend Engineer** from Theni, Tamil Nadu, India. I work at the intersection of design and engineering, building responsive web interfaces and exploring cross-platform experiences.
+I’m **Kalaiyarasu S**, a frontend engineer from Theni, Tamil Nadu. I build web apps with React and mobile interfaces with Flutter.
 
-- I build component-driven interfaces with React, JavaScript and Tailwind CSS.
-- I extend my frontend skills into mobile development with Flutter and Dart.
-- I connect user interfaces to real application logic using Node.js, Firebase and databases.
+I’m interested in what happens when a request arrives late, a connection drops or someone taps twice. I turn those recurring interface problems into small, reusable packages.
 
 ## Tech stack
 
@@ -27,11 +25,18 @@ I'm a **Frontend Engineer** from Theni, Tamil Nadu, India. I work at the interse
 
 ## Selected work
 
-| Project | Stack |
+| Project | What it does |
 | :--- | :--- |
-| [Clockify Clone](https://github.com/kalai7788/clockify-clone) — Time-tracking web interface | React · Tailwind CSS · Firebase |
-| [Med Reminder](https://github.com/kalai7788/med-reminder) | TypeScript |
-| [True Jobs](https://github.com/kalai7788/true-Jobs) | JavaScript |
+| [MediTrack](https://github.com/kalai7788/med-reminder) | Helps patients log medication and alerts caregivers about missed doses. |
+| [Yaash Flow](https://github.com/kalai7788/Yaashflow) | Brings project assignments, time tracking and team dashboards together. |
+| [Oor Letter](https://github.com/kalai7788/oor-letter) | Drafts printable civic complaints in Tamil and English. |
+| [JSON Drift](https://github.com/kalai7788/json-drift) | Compares API responses and pinpoints changes by JSON Pointer path. |
+
+## Open-source packages
+
+- **React** · [react-queryturn](https://github.com/kalai7788/react-queryturn) keeps search results current when responses arrive out of order.
+- **Flutter** · [inset_sheet_kit](https://pub.dev/packages/inset_sheet_kit) keeps bottom sheets usable when the keyboard opens.
+- **Dart** · [scan_once_guard](https://pub.dev/packages/scan_once_guard) prevents duplicate barcode actions during processing and cooldown.
 
 ## Contribution arcade
 
